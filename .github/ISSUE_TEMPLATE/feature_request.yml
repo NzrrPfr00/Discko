@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest an improvement or new feature for Discko
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      placeholder: What would you like Discko to do?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Use Case / Why It Matters
+      placeholder: How would this help your listening workflow?

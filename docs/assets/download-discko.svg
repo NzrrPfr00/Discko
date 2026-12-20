@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="84" viewBox="0 0 460 84" role="img" aria-label="Download Discko APK v0.1.0-beta.1">
+  <title>Download Discko APK v0.1.0-beta.1</title>
+  <style>
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(2.2px); }
+    }
+    .disc-spin {
+      transform-origin: 43px 37px;
+      animation: spin 6s linear infinite;
+    }
+    .dl-arrow {
+      animation: bounce 1.8s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .disc-spin, .dl-arrow { animation: none; }
+    }
+  </style>
+
+  <!-- 3D Extruded Keycap Lip (Neo-Swiss Vermilion Red) -->
+  <rect x="2" y="8" width="454" height="72" rx="12" fill="#B71C1C" />
+  <rect x="2" y="6" width="454" height="72" rx="12" fill="#E53935" />
+
+  <!-- Main Pitch-Black Keycap Face -->
+  <rect x="2" y="2" width="454" height="70" rx="12" fill="#0D0D0E" stroke="#2D2D32" stroke-width="1.5" />
+
+  <!-- Subtle Inner Hairline Rule (Swiss Print Grid) -->
+  <line x1="82" y1="16" x2="82" y2="58" stroke="#26262A" stroke-width="1" />
+  <line x1="386" y1="16" x2="386" y2="58" stroke="#26262A" stroke-width="1" />
+
+  <!-- Mini Vinyl Disc Emblem -->
+  <g class="disc-spin">
+    <circle cx="43" cy="37" r="24" fill="#18181B" stroke="#3A3A40" stroke-width="1.2" />
+    <!-- Vinyl grooves -->
+    <circle cx="43" cy="37" r="20" fill="none" stroke="#27272C" stroke-width="0.9" />
+    <circle cx="43" cy="37" r="16.5" fill="none" stroke="#2F2F36" stroke-width="0.9" />
+    <circle cx="43" cy="37" r="13" fill="none" stroke="#27272C" stroke-width="0.9" />
+    <!-- Grooves specular arc -->
+    <path d="M 27 25 A 20 20 0 0 1 55 21" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M 59 49 A 20 20 0 0 1 31 53" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.4" stroke-linecap="round" />
+    <!-- Vermilion Center Label -->
+    <circle cx="43" cy="37" r="9" fill="#E53935" />
+    <path d="M 38 33 A 6 6 0 0 1 48 33" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round" />
+    <!-- Spindle Hole -->
+    <circle cx="43" cy="37" r="2.6" fill="#0D0D0E" />
+  </g>
+  <!-- Crisp Tonearm Indicator Dot -->
+  <circle cx="64" cy="18" r="2.4" fill="#F4F1EA" />
+  <circle cx="64" cy="18" r="1" fill="#E53935" />
+
+  <!-- Kicker Pill + Headline -->
+  <rect x="98" y="15" width="76" height="15" rx="3" fill="#1E1E22" stroke="#3A3A40" stroke-width="0.8" />
+  <circle cx="106" cy="22.5" r="2.5" fill="#E53935" />
+  <text x="113" y="25.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.8" fill="#F4F1EA">DIRECT APK</text>
+
+  <text x="182" y="25.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="0.6" fill="#9E9EA7">v0.1.0-beta.1  ·  5.7 MB</text>
+
+  <text x="98" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F4F1EA">Download Discko</text>
+
+  <!-- Right 3D Vermilion Download Keycap -->
+  <rect x="400" y="19" width="42" height="40" rx="8" fill="#8E1616" />
+  <rect x="400" y="15" width="42" height="40" rx="8" fill="#E53935" stroke="#FF6B68" stroke-opacity="0.45" stroke-width="1" />
+  <g class="dl-arrow">
+    <path d="M 421 25 V 39" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" />
+    <path d="M 414.5 33.5 L 421 40 L 427.5 33.5" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <line x1="413" y1="45.5" x2="429" y2="45.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+</svg>

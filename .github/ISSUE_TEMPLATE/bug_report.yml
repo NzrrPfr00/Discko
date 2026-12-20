@@ -1,0 +1,40 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Discko
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Discko Version
+      placeholder: "e.g. 0.1.0-beta.1"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone Model & Android Version
+      placeholder: "e.g. Samsung Galaxy S10e, Android 12 (API 31)"
+    validations:
+      required: true
+  - type: input
+    id: dac
+    attributes:
+      label: Audio Output / USB DAC (if relevant)
+      placeholder: "e.g. Hi-MAX CB1200AU / Speaker / Bluetooth"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Go to ...
+        2. Tap ...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
