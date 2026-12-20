@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" aria-label="Discko Audio Pipeline — Real Signal Path">
-  <title>Discko Audio Pipeline — Real Signal Path</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" aria-label="Discko Audio Pipeline: Real Signal Path">
+  <title>Discko Audio Pipeline: Real Signal Path</title>
   <rect x="1" y="1" width="958" height="302" rx="14" fill="#0D0D0F" stroke="#26262C" stroke-width="1.5" />
 
   <!-- Header -->
   <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#E53935">AUDIO SIGNAL PATH</text>
-  <text x="172" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#7E7E8A">—  Alur PCM asli dari storage ke telinga</text>
+  <text x="172" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#7E7E8A">|  Alur PCM asli dari storage ke telinga</text>
   <line x1="28" y1="48" x2="932" y2="48" stroke="#1F1F26" stroke-width="1" />
 
   <!-- Stage 1: Source File -->
@@ -99,7 +99,7 @@
     <rect x="0" y="0" width="118" height="24" rx="4" fill="#1E1E24" stroke="#3A3A44" stroke-width="1" />
     <circle cx="12" cy="12" r="3.2" fill="#E53935" />
     <text x="22" y="15.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.7" fill="#F4F1EA">USB HID PEQ</text>
-    <text x="132" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, sans-serif" font-size="12" fill="#A2A2AE">Jalur kontrol terpisah (Android 12+) — tulis filter EQ langsung ke chip DSP dongle di kedua jalur.</text>
+    <text x="132" y="15.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, sans-serif" font-size="12" fill="#A2A2AE">Jalur kontrol terpisah (Android 12+): tulis filter EQ langsung ke chip DSP dongle di kedua jalur.</text>
   </g>
 
   <!-- Clean dashed control arrow along right margin up to BOTH USB DAC outputs -->

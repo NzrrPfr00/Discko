@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-label="Discko — Offline Android DAP">
-  <title>Discko — Offline Android DAP</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-label="Discko: Offline Android DAP">
+  <title>Discko: Offline Android DAP</title>
   <defs>
     <pattern id="dotGrid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#232328" />
@@ -98,7 +98,7 @@
     </g>
 
     <!-- Tagline -->
-    <text x="45" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#B8B8C2">HP lama di laci? Jangan dijual dulu — coba jadiin DAP.</text>
+    <text x="45" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#B8B8C2">HP lama di laci? Jangan dijual dulu. Coba jadiin DAP.</text>
 
     <!-- Micro spec line -->
     <text x="45" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#7D7D88">FLAC · WAV · ALAC · MP3   /   USB PEQ · 10-BAND EQ   /   OLED DISC AOD</text>
