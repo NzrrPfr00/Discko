@@ -9,8 +9,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/NzrrPfr00/Discko/releases/latest">Release notes &amp; SHA-256 checksum</a> · Android 12+ (API 31+) · Signed APK (~5.7 MB) · Gratis &amp; Tanpa Iklan</sub><br />
-  <sub>Suka pakai Discko? <a href="https://trakteer.id/nzrr00">Dukung pengembangan lewat Trakteer</a> (opsional, QRIS &amp; e-wallet).</sub>
+  <sub><a href="https://github.com/NzrrPfr00/Discko/releases/latest">Release notes &amp; SHA-256 checksum</a> · Android 12+ (API 31+) · Signed APK (~5.7 MB) · Gratis &amp; Tanpa Iklan</sub>
 </p>
 
 ---
@@ -103,3 +102,13 @@ Discko hanya menulis **register EQ HID**, **tidak** melakukan update firmware, D
 
 - Referensi protokol USB HID PEQ terinspirasi dari [`jeromeof/devicePEQ`](https://github.com/jeromeof/devicePEQ).
 - Lirik online opsional didukung oleh [LRCLIB](https://lrclib.net/).
+
+---
+
+## Dukung Discko
+
+<p align="center">
+  <a href="https://trakteer.id/nzrr00">
+    <img src="./docs/assets/discko-donate-mascot.svg" alt="Dukung Discko lewat Trakteer" width="100%" />
+  </a>
+</p>
