@@ -76,6 +76,6 @@
 
     <!-- Big mobile-friendly tagline -->
     <text x="26" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600" fill="#F4F1EA">Hp lamamu nganggur? Jadiin DAP aja</text>
-    <text x="26" y="251" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#A9A9B5">Bukan DAP mahal. Gratis, tanpa iklan, masih beta.</text>
+    <text x="26" y="251" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#A9A9B5">Gratis, tanpa iklan. Yuk bantu uji betanya.</text>
   </g>
 </svg>
