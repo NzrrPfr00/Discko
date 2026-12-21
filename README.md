@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/NzrrPfr00/Discko/releases/latest">Release notes &amp; SHA-256 checksum</a> · Android 12+ (API 31+) · Signed APK (~5.7 MB) · Gratis &amp; Tanpa Iklan</sub>
+  <sub><a href="https://github.com/NzrrPfr00/Discko/releases/latest">Release notes &amp; SHA-256 checksum</a> · Android 12+ (API 31+) · Signed APK (~5.7 MB) · Gratis &amp; Tanpa Iklan</sub><br />
+  <sub>Suka pakai Discko? <a href="https://trakteer.id/nzrr00">Dukung pengembangan lewat Trakteer</a> (opsional, QRIS &amp; e-wallet).</sub>
 </p>
 
 ---
