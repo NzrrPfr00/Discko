@@ -4,9 +4,6 @@
     <clipPath id="cardClip">
       <rect x="0" y="0" width="960" height="236" rx="14" />
     </clipPath>
-    <clipPath id="mascotWindow">
-      <rect x="18" y="18" width="224" height="200" rx="12" />
-    </clipPath>
   </defs>
   <style>
     @keyframes headBob {
@@ -19,9 +16,9 @@
       0%, 100% { transform: rotate(0deg); }
       50%      { transform: rotate(10deg); }
     }
-    @keyframes pawPoint {
-      0%, 100% { transform: translateX(0px); }
-      50%      { transform: translateX(10px); }
+    @keyframes pawWave {
+      0%, 100% { transform: rotate(0deg); }
+      50%      { transform: rotate(-10deg); }
     }
     @keyframes noteFloat1 {
       0%, 100% { transform: translateY(0px); opacity: 0.4; }
@@ -30,6 +27,10 @@
     @keyframes noteFloat2 {
       0%, 100% { transform: translateY(-4px); opacity: 0.9; }
       50%      { transform: translateY(6px); opacity: 0.35; }
+    }
+    @keyframes cuePulse {
+      0%, 100% { transform: translateX(0px); opacity: 0.55; }
+      50%      { transform: translateX(5px); opacity: 1; }
     }
     @keyframes arrowNudge {
       0%, 100% { transform: translateX(0px); }
@@ -43,8 +44,9 @@
       transform-origin: 625px 625px;
       animation: tailWag 0.9s ease-in-out infinite;
     }
-    .pointer-paw {
-      animation: pawPoint 1.3s ease-in-out infinite;
+    .sammy-paw {
+      transform-origin: 610px 625px;
+      animation: pawWave 1.3s ease-in-out infinite;
     }
     .note1 {
       animation: noteFloat1 2.2s ease-in-out infinite;
@@ -52,11 +54,14 @@
     .note2 {
       animation: noteFloat2 2.6s ease-in-out 0.4s infinite;
     }
+    .cue {
+      animation: cuePulse 1.3s ease-in-out infinite;
+    }
     .btn-arrow {
       animation: arrowNudge 1.4s ease-in-out infinite;
     }
     @media (prefers-reduced-motion: reduce) {
-      .sammy-head, .sammy-tail, .pointer-paw, .note1, .note2, .btn-arrow { animation: none; }
+      .sammy-head, .sammy-tail, .sammy-paw, .note1, .note2, .cue, .btn-arrow { animation: none; }
     }
   </style>
 
@@ -68,104 +73,100 @@
     <!-- Bottom crimson hairline -->
     <rect x="0" y="231" width="960" height="5" fill="#C81D25" />
 
-    <!-- Warm Cream frame housing the real Samoyed mascot -->
-    <rect x="18" y="18" width="224" height="200" rx="12" fill="#F4F1EA" stroke="#2D2D34" stroke-width="1.5" />
+    <!-- Unified Warm Cream left stage with clean angled edge -->
+    <path d="M 0 0 L 292 0 Q 312 0 304 20 L 270 231 L 0 231 Z" fill="#F4F1EA" />
 
-    <!-- Floating minimal music notes in mascot window -->
+    <!-- Subtle music notes around mascot -->
     <g class="note1" fill="#C81D25">
-      <circle cx="48" cy="54" r="4.5" />
-      <rect x="51" y="34" width="2.4" height="20" />
-      <path d="M 52 34 L 62 31 L 62 37 L 52 40 Z" />
+      <circle cx="42" cy="54" r="4.5" />
+      <rect x="45" y="34" width="2.4" height="20" />
+      <path d="M 46 34 L 56 31 L 56 37 L 46 40 Z" />
     </g>
-    <g class="note2" fill="#141413" opacity="0.8">
-      <circle cx="206" cy="50" r="4" />
-      <rect x="208.5" y="32" width="2.2" height="18" />
-      <path d="M 209.5 32 L 218 29 L 218 34.5 L 209.5 37.5 Z" />
+    <g class="note2" fill="#141413" opacity="0.75">
+      <circle cx="222" cy="48" r="4" />
+      <rect x="224.5" y="30" width="2.2" height="18" />
+      <path d="M 225.5 30 L 234 27 L 234 32.5 L 225.5 35.5 Z" />
     </g>
 
-    <!-- Actual Samoyed mascot SVG (scaled cleanly from 1024x1024 source) -->
-    <g clip-path="url(#mascotWindow)">
-      <g transform="translate(-39, -30) scale(0.328)">
-        <g fill="none" stroke="#000000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
-          <!-- Animated wagging tail -->
-          <g class="sammy-tail">
-            <path d="M 624 662 C 716 668, 782 598, 774 510 C 768 452, 728 418, 676 426 C 656 428, 640 442, 636 462 C 672 470, 684 512, 666 554 C 654 584, 632 606, 616 616 Z" fill="#F4F1EA" />
-          </g>
+    <!-- Samoyed mascot with re-posed front-right arm waving/pointing naturally from shoulder -->
+    <g transform="translate(-44, -26) scale(0.328)">
+      <g fill="none" stroke="#000000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Animated wagging tail -->
+        <g class="sammy-tail">
+          <path d="M 624 662 C 716 668, 782 598, 774 510 C 768 452, 728 418, 676 426 C 656 428, 640 442, 636 462 C 672 470, 684 512, 666 554 C 654 584, 632 606, 616 616 Z" fill="#F4F1EA" />
+        </g>
 
-          <!-- Body & legs -->
-          <path d="M 384 540 Q 338 608 356 672 Q 366 726 416 732 H 608 Q 658 726 668 672 Q 686 608 640 540" fill="#F4F1EA" />
-          <path d="M 456 626 V 730" />
-          <path d="M 568 626 V 730" />
-          <line x1="428" y1="730" x2="428" y2="716" stroke-width="11" />
-          <line x1="596" y1="730" x2="596" y2="716" stroke-width="11" />
+        <!-- Body & grounded left front leg -->
+        <path d="M 384 540 Q 338 608 356 672 Q 366 726 416 732 H 608 Q 658 726 668 672 Q 686 608 640 540" fill="#F4F1EA" />
+        <path d="M 456 626 V 730" />
+        <line x1="428" y1="730" x2="428" y2="716" stroke-width="11" />
 
-          <!-- Chest ruff -->
-          <path d="M 366 534 Q 404 592 464 598 Q 494 624 512 628 Q 530 624 560 598 Q 620 592 658 534" fill="#F4F1EA" stroke="#000000" stroke-width="14" />
+        <!-- Re-posed right front paw raised smoothly from shoulder, pointing right toward Trakteer -->
+        <g class="sammy-paw">
+          <path d="M 594 606 C 656 594, 738 564, 796 544 C 826 534, 846 566, 816 588 C 762 622, 680 648, 608 656 Z" fill="#F4F1EA" stroke="#000000" stroke-width="15" />
+          <!-- Soft paw toe ticks + cute crimson pad peeking out -->
+          <circle cx="806" cy="566" r="11" fill="#C81D25" stroke="none" />
+          <line x1="818" y1="546" x2="808" y2="556" stroke-width="9" />
+          <line x1="826" y1="564" x2="816" y2="568" stroke-width="9" />
+        </g>
 
-          <!-- Crimson collar & charm -->
-          <path d="M 412 560 Q 512 590 612 560" stroke="#C81D25" stroke-width="17" />
-          <circle cx="512" cy="596" r="14" fill="#C81D25" stroke="#C81D25" stroke-width="2" />
+        <!-- Chest ruff -->
+        <path d="M 366 534 Q 404 592 464 598 Q 494 624 512 628 Q 530 624 560 598 Q 620 592 658 534" fill="#F4F1EA" stroke="#000000" stroke-width="14" />
 
-          <!-- Animated head + headphones bobbing to the beat -->
-          <g class="sammy-head">
-            <path d="M 348 338 C 322 256, 358 214, 412 246 Q 432 258 442 276" fill="#F4F1EA" />
-            <path d="M 676 338 C 702 256, 666 214, 612 246 Q 592 258 582 276" fill="#F4F1EA" />
-            <path d="M 366 296 Q 382 274 402 288" stroke-width="10" />
-            <path d="M 658 296 Q 642 274 622 288" stroke-width="10" />
+        <!-- Crimson collar & charm -->
+        <path d="M 412 560 Q 512 590 612 560" stroke="#C81D25" stroke-width="17" />
+        <circle cx="512" cy="596" r="14" fill="#C81D25" stroke="#C81D25" stroke-width="2" />
 
-            <path d="M 416 278 Q 512 256 608 278 Q 682 296 692 356 Q 728 386 704 432 Q 728 480 676 516 Q 638 566 512 572 Q 386 566 348 516 Q 296 480 320 432 Q 296 386 332 356 Q 342 296 416 278 Z" fill="#F4F1EA" />
+        <!-- Animated head + headphones bobbing gently -->
+        <g class="sammy-head">
+          <path d="M 348 338 C 322 256, 358 214, 412 246 Q 432 258 442 276" fill="#F4F1EA" />
+          <path d="M 676 338 C 702 256, 666 214, 612 246 Q 592 258 582 276" fill="#F4F1EA" />
+          <path d="M 366 296 Q 382 274 402 288" stroke-width="10" />
+          <path d="M 658 296 Q 642 274 622 288" stroke-width="10" />
 
-            <path d="M 432 456 C 424 414, 464 388, 512 388 C 560 388, 600 414, 592 456 C 586 514, 558 540, 512 540 C 466 540, 438 514, 432 456 Z" fill="#F4F1EA" stroke="#CFCBC2" stroke-width="7" />
-            <path d="M 488 408 Q 512 396 536 408" stroke="#000000" stroke-width="8" opacity="0.28" />
+          <path d="M 416 278 Q 512 256 608 278 Q 682 296 692 356 Q 728 386 704 432 Q 728 480 676 516 Q 638 566 512 572 Q 386 566 348 516 Q 296 480 320 432 Q 296 386 332 356 Q 342 296 416 278 Z" fill="#F4F1EA" />
 
-            <path d="M 416 392 Q 436 374 456 390" stroke="#000000" stroke-width="12" fill="none" />
-            <path d="M 568 390 Q 588 374 608 392" stroke="#000000" stroke-width="12" fill="none" />
+          <path d="M 432 456 C 424 414, 464 388, 512 388 C 560 388, 600 414, 592 456 C 586 514, 558 540, 512 540 C 466 540, 438 514, 432 456 Z" fill="#F4F1EA" stroke="#CFCBC2" stroke-width="7" />
+          <path d="M 488 408 Q 512 396 536 408" stroke="#000000" stroke-width="8" opacity="0.28" />
 
-            <path d="M 484 440 C 484 426, 540 426, 540 440 C 540 456, 522 470, 512 470 C 502 470, 484 456, 484 440 Z" fill="#000000" stroke="none" />
-            <line x1="512" y1="468" x2="512" y2="492" stroke="#000000" stroke-width="11" />
-            <path d="M 458 486 Q 486 520 512 492 Q 538 520 566 486" stroke="#000000" stroke-width="11" fill="none" />
-            <path d="M 498 510 Q 512 528 526 510" fill="#C81D25" stroke="#C81D25" stroke-width="7" stroke-linejoin="round" />
+          <path d="M 416 392 Q 436 374 456 390" stroke="#000000" stroke-width="12" fill="none" />
+          <path d="M 568 390 Q 588 374 608 392" stroke="#000000" stroke-width="12" fill="none" />
 
-            <!-- Headphones -->
-            <path d="M 314 388 C 310 202, 714 202, 710 388" fill="none" stroke="#000000" stroke-width="18" />
-            <rect x="278" y="358" width="52" height="106" rx="26" fill="#000000" stroke="#000000" stroke-width="4" />
-            <rect x="694" y="358" width="52" height="106" rx="26" fill="#000000" stroke="#000000" stroke-width="4" />
-            <rect x="292" y="388" width="11" height="46" rx="5.5" fill="#C81D25" stroke="none" />
-            <rect x="721" y="388" width="11" height="46" rx="5.5" fill="#C81D25" stroke="none" />
-            <path d="M 304 464 C 296 544, 258 584, 260 644" fill="none" stroke="#C81D25" stroke-width="8" />
-            <circle cx="260" cy="656" r="10" fill="#C81D25" stroke="none" />
-          </g>
+          <path d="M 484 440 C 484 426, 540 426, 540 440 C 540 456, 522 470, 512 470 C 502 470, 484 456, 484 440 Z" fill="#000000" stroke="none" />
+          <line x1="512" y1="468" x2="512" y2="492" stroke="#000000" stroke-width="11" />
+          <path d="M 458 486 Q 486 520 512 492 Q 538 520 566 486" stroke="#000000" stroke-width="11" fill="none" />
+          <path d="M 498 510 Q 512 528 526 510" fill="#C81D25" stroke="#C81D25" stroke-width="7" stroke-linejoin="round" />
+
+          <!-- Headphones -->
+          <path d="M 314 388 C 310 202, 714 202, 710 388" fill="none" stroke="#000000" stroke-width="18" />
+          <rect x="278" y="358" width="52" height="106" rx="26" fill="#000000" stroke="#000000" stroke-width="4" />
+          <rect x="694" y="358" width="52" height="106" rx="26" fill="#000000" stroke="#000000" stroke-width="4" />
+          <rect x="292" y="388" width="11" height="46" rx="5.5" fill="#C81D25" stroke="none" />
+          <rect x="721" y="388" width="11" height="46" rx="5.5" fill="#C81D25" stroke="none" />
+          <path d="M 304 464 C 296 544, 258 584, 260 644" fill="none" stroke="#C81D25" stroke-width="8" />
+          <circle cx="260" cy="656" r="10" fill="#C81D25" stroke="none" />
         </g>
       </g>
     </g>
 
-    <!-- Animated Samoyed pointing paw reaching across toward the donation button -->
-    <g class="pointer-paw">
-      <!-- Arm emerging from mascot card -->
-      <path d="M 228 158 L 288 144 C 304 140, 308 164, 292 168 L 232 182 Z" fill="#F4F1EA" stroke="#000000" stroke-width="3.5" stroke-linejoin="round" />
-      <!-- Cute toe pads -->
-      <circle cx="288" cy="154" r="3" fill="#C81D25" />
-      <!-- Motion cue chevrons pointing directly at the Trakteer CTA -->
-      <g stroke="#C81D25" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
-        <polyline points="312,147 321,155 312,163" />
-        <polyline points="325,147 334,155 325,163" stroke-opacity="0.55" />
-      </g>
+    <!-- Subtle animated directional chevrons extending from the raised paw toward the CTA -->
+    <g class="cue" stroke="#C81D25" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polyline points="264,146 273,154 264,162" />
+      <polyline points="278,146 287,154 278,162" stroke-opacity="0.55" />
     </g>
 
     <!-- Copy area -->
-    <rect x="356" y="42" width="194" height="22" rx="4" fill="#18181D" stroke="#303039" stroke-width="1" />
-    <circle cx="369" cy="53" r="3" fill="#C81D25" />
-    <text x="378" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#F4F1EA">OPSIONAL · SUPPORT INDIE</text>
+    <rect x="336" y="42" width="194" height="22" rx="4" fill="#18181D" stroke="#303039" stroke-width="1" />
+    <circle cx="349" cy="53" r="3" fill="#C81D25" />
+    <text x="358" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#F4F1EA">OPSIONAL · SUPPORT INDIE</text>
 
-    <text x="356" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.6" fill="#F4F1EA">Suka pakai Discko?</text>
-    <text x="356" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#A6A6B2">Traktir kopi atau kaset biar project ini lanjut terus.</text>
-    <text x="356" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#7D7D88">QRIS · GoPay · OVO · DANA · ShopeePay</text>
+    <text x="336" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.6" fill="#F4F1EA">Suka pakai Discko?</text>
+    <text x="336" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#A6A6B2">Traktir kopi atau kaset biar project ini lanjut terus.</text>
+    <text x="336" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#7D7D88">QRIS · GoPay · OVO · DANA · ShopeePay</text>
 
     <!-- Matte Crimson 3D Keycap Trakteer CTA Button -->
     <g transform="translate(704, 78)">
-      <!-- Plinth lip -->
       <rect x="0" y="6" width="224" height="68" rx="10" fill="#7D1117" />
-      <!-- Matte button face -->
       <rect x="0" y="0" width="224" height="68" rx="10" fill="#C81D25" stroke="#3A0A0C" stroke-width="1" />
       <text x="22" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#F6C8CA">TRAKTEER.ID/NZRR00</text>
       <text x="22" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Montserrat, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">Traktir di Sini</text>
