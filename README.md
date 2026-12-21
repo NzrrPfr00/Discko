@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/NzrrPfr00/Discko/releases/latest">Release notes &amp; SHA-256</a> · Android 12+ · ~5.7 MB · Gratis</sub>
+  <sub><a href="https://github.com/NzrrPfr00/Discko/releases/latest">Release notes &amp; SHA-256</a> · <a href="./docs/PANDUAN.md">Panduan Pakai (Manual)</a> · Android 12+ · ~5.7 MB · Gratis</sub>
 </p>
 
 ---
@@ -88,6 +88,17 @@ Discko masih beta awal, jadi belum sempurna. Di luar sana sudah banyak pemutar m
 Silakan download dan coba betanya. Kalau ketemu bug atau mau request fitur, tulis aja di [Issues](https://github.com/NzrrPfr00/Discko/issues). Semoga kalian suka sama versi beta ini, dan semoga nanti masih tertarik buat nyobain versi 1.0-nya.
 
 ---
+
+## Cara Pakai Singkat
+
+1. **Install APK:** unduh `Discko.apk`, izinkan instal dari sumber tidak dikenal, lalu berikan izin akses audio/media lokal.
+2. **Library rapi:** folder HP ada di **`Di Perangkat`**, sedangkan **`Playlist`** murni buatanmu (tahan lama tile playlist untuk `Ganti Nama` / `Hapus Playlist`).
+3. **Gestur cepat:** geser Mini Player kiri/kanan (ganti lagu) atau ke atas (buka Now Playing), dan geser lagu ke kanan di daftar untuk **Putar Berikutnya**.
+4. **EQ & USB PEQ:** atur 10-band EQ / import AutoEQ `.txt` di Now Playing, atau colok dongle DAC lalu izinkan akses USB untuk Hardware PEQ.
+5. **Mode Disc:** tekan **`Disc`** di Now Playing untuk tampilan piringan OLED AOD.
+
+**Butuh langkah lengkap, FAQ, dan tips aman?**  
+👉 [**Baca Panduan Pakai Lengkap (`PANDUAN.md`)**](./docs/PANDUAN.md)
 
 ## Kompatibilitas USB Hardware PEQ
 
