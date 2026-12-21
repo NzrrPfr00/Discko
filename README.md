@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="./docs/assets/discko-banner.svg" alt="Discko: Offline Android DAP" width="100%" />
+  <img src="./docs/assets/discko-banner.svg" alt="Discko: Offline Android DAP" width="480" />
 </p>
 
 <p align="center">
   <a href="https://github.com/NzrrPfr00/Discko/releases/latest/download/Discko.apk">
-    <img src="./docs/assets/download-discko.svg" alt="Download Discko APK v0.1.0-beta.1" width="460" />
+    <img src="./docs/assets/download-discko.svg" alt="Download Discko APK v0.1.0-beta.1" width="420" />
   </a>
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/NzrrPfr00/Discko/releases/latest">Release notes &amp; SHA-256 checksum</a> · Android 12+ (API 31+) · Signed APK (~5.7 MB) · Gratis &amp; Tanpa Iklan</sub>
+  <sub><a href="https://github.com/NzrrPfr00/Discko/releases/latest">Release notes &amp; SHA-256</a> · Android 12+ · ~5.7 MB · Gratis</sub>
 </p>
 
 ---
@@ -22,30 +22,32 @@ Proyek ini berawal dari satu ide simpel: HP Android lama di rumah sebenernya mas
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <img src="./docs/assets/screenshots/home-dark.png" alt="Discko Home Dark" width="240" /><br />
+    <td align="center" width="50%">
+      <img src="./docs/assets/screenshots/home-dark.png" alt="Discko Home Dark" width="260" /><br />
       <sub><b>Home (OLED Dark)</b></sub>
     </td>
-    <td align="center" width="33%">
-      <img src="./docs/assets/screenshots/now-playing-dark.png" alt="Discko Now Playing" width="240" /><br />
+    <td align="center" width="50%">
+      <img src="./docs/assets/screenshots/now-playing-dark.png" alt="Discko Now Playing" width="260" /><br />
       <sub><b>Now Playing</b></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="./docs/assets/screenshots/lyrics-dark.png" alt="Discko Synced Lyrics" width="240" /><br />
-      <sub><b>Synced Lyrics</b></sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
-      <img src="./docs/assets/screenshots/equalizer-dark.png" alt="Discko 10-Band EQ & AutoEQ" width="240" /><br />
+    <td align="center" width="50%">
+      <img src="./docs/assets/screenshots/lyrics-dark.png" alt="Discko Synced Lyrics" width="260" /><br />
+      <sub><b>Synced Lyrics</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./docs/assets/screenshots/equalizer-dark.png" alt="Discko 10-Band EQ & AutoEQ" width="260" /><br />
       <sub><b>10-Band EQ &amp; AutoEQ</b></sub>
     </td>
-    <td align="center" width="33%">
-      <img src="./docs/assets/screenshots/usb-peq-dark.png" alt="Discko USB Hardware PEQ" width="240" /><br />
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./docs/assets/screenshots/usb-peq-dark.png" alt="Discko USB Hardware PEQ" width="260" /><br />
       <sub><b>USB Hardware PEQ</b></sub>
     </td>
-    <td align="center" width="33%">
-      <img src="./docs/assets/screenshots/home-light.png" alt="Discko Home Light" width="240" /><br />
+    <td align="center" width="50%">
+      <img src="./docs/assets/screenshots/home-light.png" alt="Discko Home Light" width="260" /><br />
       <sub><b>Home (Warm Cream)</b></sub>
     </td>
   </tr>
@@ -58,7 +60,7 @@ Proyek ini berawal dari satu ide simpel: HP Android lama di rumah sebenernya mas
 ## Cara Kerja Jalur Audionya
 
 <p align="center">
-  <img src="./docs/assets/discko-signal-path.svg" alt="Discko Audio Signal Path" width="100%" />
+  <img src="./docs/assets/discko-signal-path.svg" alt="Discko Audio Signal Path" width="420" />
 </p>
 
 ## Yang udah bisa dicoba di `v0.1.0-beta.1`
@@ -109,6 +111,6 @@ Discko hanya menulis **register EQ HID**, **tidak** melakukan update firmware, D
 
 <p align="center">
   <a href="https://trakteer.id/nzrr00">
-    <img src="./docs/assets/discko-donate-mascot.svg" alt="Dukung Discko lewat Trakteer" width="100%" />
+    <img src="./docs/assets/discko-donate-mascot.svg" alt="Dukung Discko lewat Trakteer" width="420" />
   </a>
 </p>
